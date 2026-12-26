@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "books": {
+    "ausmalbuch": {
+      "digest": "9fa2d94b03cfd737",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Tierreime zum Ausmalen",
+      "series": "ser-ausmalbuecher-3-5"
+    },
+    "der-abwasch-bleibt": {
+      "digest": "af92f6f1f3b21e45",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Der Abwasch bleibt",
+      "series": "ser-projekt-sachbuch"
+    },
+    "dinosaurier": {
+      "digest": "edc87f03a538197f",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Stampfen, Brüllen, Staunen",
+      "series": "ser-ausmalbuecher-3-5"
+    },
+    "jahreszeiten": {
+      "digest": "9f84b46e17ab3167",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Frühling, Sommer, Herbst, Winter",
+      "series": "ser-ausmalbuecher-3-5"
+    },
+    "keiner-wars": {
+      "digest": "982732349b219ae3",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Keiner war’s?",
+      "series": ""
+    },
+    "rollen-fahren-fliegen": {
+      "digest": "2a17c0712abec7e2",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Rollen, Fahren, Fliegen",
+      "series": "ser-ausmalbuecher-3-5"
+    },
+    "saftig-suess-knackig": {
+      "digest": "32660806d7608693",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Saftig, Süß, Knackig",
+      "series": "ser-ausmalbuecher-3-5"
+    },
+    "tiere": {
+      "digest": "9fa2d94b03cfd737",
+      "date": "2026-12-25T09:35:33+00:00",
+      "title": "Brüllen, Muhen, Quaken",
+      "series": "ser-ausmalbuecher-3-5"
+    }
+  },
+  "events": [
+    {
+      "id": "ausmalbuch:9fa2d94b03cf",
+      "guid": "ausmalbuch:9fa2d94b03cf",
+      "slug": "ausmalbuch",
+      "title": "Tierreime zum Ausmalen",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 6,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "der-abwasch-bleibt:af92f6f1f3b2",
+      "guid": "der-abwasch-bleibt:af92f6f1f3b2",
+      "slug": "der-abwasch-bleibt",
+      "title": "Der Abwasch bleibt",
+      "series": "ser-projekt-sachbuch",
+      "volume": 2,
+      "sections": 43,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "dinosaurier:edc87f03a538",
+      "guid": "dinosaurier:edc87f03a538",
+      "slug": "dinosaurier",
+      "title": "Stampfen, Brüllen, Staunen",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 3,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "jahreszeiten:9f84b46e17ab",
+      "guid": "jahreszeiten:9f84b46e17ab",
+      "slug": "jahreszeiten",
+      "title": "Frühling, Sommer, Herbst, Winter",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 5,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "keiner-wars:982732349b21",
+      "guid": "keiner-wars:982732349b21",
+      "slug": "keiner-wars",
+      "title": "Keiner war’s?",
+      "series": "",
+      "volume": 0,
+      "sections": 11,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "rollen-fahren-fliegen:2a17c0712abe",
+      "guid": "rollen-fahren-fliegen:2a17c0712abe",
+      "slug": "rollen-fahren-fliegen",
+      "title": "Rollen, Fahren, Fliegen",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 4,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "saftig-suess-knackig:32660806d760",
+      "guid": "saftig-suess-knackig:32660806d760",
+      "slug": "saftig-suess-knackig",
+      "title": "Saftig, Süß, Knackig",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 2,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "id": "tiere:9fa2d94b03cf",
+      "guid": "tiere:9fa2d94b03cf",
+      "slug": "tiere",
+      "title": "Brüllen, Muhen, Quaken",
+      "series": "ser-ausmalbuecher-3-5",
+      "volume": 1,
+      "sections": 25,
+      "first": true,
+      "date": "2026-12-25T09:35:33+00:00"
+    }
+  ],
+  "series": {
+    "ser-ausmalbuecher-3-5": [
+      {
+        "id": "ausmalbuch:9fa2d94b03cf",
+        "guid": "ausmalbuch:9fa2d94b03cf",
+        "slug": "ausmalbuch",
+        "title": "Tierreime zum Ausmalen",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 6,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      },
+      {
+        "id": "dinosaurier:edc87f03a538",
+        "guid": "dinosaurier:edc87f03a538",
+        "slug": "dinosaurier",
+        "title": "Stampfen, Brüllen, Staunen",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 3,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      },
+      {
+        "id": "jahreszeiten:9f84b46e17ab",
+        "guid": "jahreszeiten:9f84b46e17ab",
+        "slug": "jahreszeiten",
+        "title": "Frühling, Sommer, Herbst, Winter",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 5,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      },
+      {
+        "id": "rollen-fahren-fliegen:2a17c0712abe",
+        "guid": "rollen-fahren-fliegen:2a17c0712abe",
+        "slug": "rollen-fahren-fliegen",
+        "title": "Rollen, Fahren, Fliegen",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 4,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      },
+      {
+        "id": "saftig-suess-knackig:32660806d760",
+        "guid": "saftig-suess-knackig:32660806d760",
+        "slug": "saftig-suess-knackig",
+        "title": "Saftig, Süß, Knackig",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 2,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      },
+      {
+        "id": "tiere:9fa2d94b03cf",
+        "guid": "tiere:9fa2d94b03cf",
+        "slug": "tiere",
+        "title": "Brüllen, Muhen, Quaken",
+        "series": "ser-ausmalbuecher-3-5",
+        "volume": 1,
+        "sections": 25,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      }
+    ],
+    "ser-projekt-sachbuch": [
+      {
+        "id": "der-abwasch-bleibt:af92f6f1f3b2",
+        "guid": "der-abwasch-bleibt:af92f6f1f3b2",
+        "slug": "der-abwasch-bleibt",
+        "title": "Der Abwasch bleibt",
+        "series": "ser-projekt-sachbuch",
+        "volume": 2,
+        "sections": 43,
+        "first": true,
+        "date": "2026-12-25T09:35:33+00:00"
+      }
+    ]
+  }
+}

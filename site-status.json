@@ -1,0 +1,20 @@
+{
+  "publish": true,
+  "reason": "veröffentlichbar (Seiten-Repo chillyconcane/Aufgeschrieben)",
+  "site_repo": "chillyconcane/Aufgeschrieben",
+  "site_title": "YAWA",
+  "books": [
+    "der-abwasch-bleibt",
+    "tiere",
+    "saftig-suess-knackig",
+    "dinosaurier",
+    "rollen-fahren-fliegen",
+    "keiner-wars",
+    "jahreszeiten",
+    "ausmalbuch"
+  ],
+  "search": true,
+  "theme": "revier",
+  "sort": "reihe",
+  "notes": []
+}

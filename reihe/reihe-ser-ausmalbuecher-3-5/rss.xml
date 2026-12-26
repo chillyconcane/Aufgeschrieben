@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Ausmalbücher 3 - 5 – Änderungen</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/</link>
+<description>Was sich in den Büchern der Bibliothek geändert hat.</description>
+<language>de-de</language>
+<lastBuildDate>Sat, 26 Dec 2026 12:44:43 +0000</lastBuildDate>
+<atom:link href="https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Band 6: Der Band „Tierreime zum Ausmalen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/ausmalbuch/</link>
+<guid isPermaLink="false">ausmalbuch:9fa2d94b03cf</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 6: Der Band „Tierreime zum Ausmalen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Band 3: Der Band „Stampfen, Brüllen, Staunen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/dinosaurier/</link>
+<guid isPermaLink="false">dinosaurier:edc87f03a538</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 3: Der Band „Stampfen, Brüllen, Staunen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Band 5: Der Band „Frühling, Sommer, Herbst, Winter“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/jahreszeiten/</link>
+<guid isPermaLink="false">jahreszeiten:9f84b46e17ab</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 5: Der Band „Frühling, Sommer, Herbst, Winter“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Band 4: Der Band „Rollen, Fahren, Fliegen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/rollen-fahren-fliegen/</link>
+<guid isPermaLink="false">rollen-fahren-fliegen:2a17c0712abe</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 4: Der Band „Rollen, Fahren, Fliegen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Band 2: Der Band „Saftig, Süß, Knackig“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/saftig-suess-knackig/</link>
+<guid isPermaLink="false">saftig-suess-knackig:32660806d760</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 2: Der Band „Saftig, Süß, Knackig“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Band 1: Der Band „Brüllen, Muhen, Quaken“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-ausmalbuecher-3-5/buch/tiere/</link>
+<guid isPermaLink="false">tiere:9fa2d94b03cf</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 1: Der Band „Brüllen, Muhen, Quaken“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Projekt Sachbuch – Änderungen</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-projekt-sachbuch/</link>
+<description>Was sich in den Büchern der Bibliothek geändert hat.</description>
+<language>de-de</language>
+<lastBuildDate>Sat, 26 Dec 2026 12:44:43 +0000</lastBuildDate>
+<atom:link href="https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-projekt-sachbuch/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Band 2: Der Band „Der Abwasch bleibt“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/reihe/reihe-ser-projekt-sachbuch/buch/der-abwasch-bleibt/</link>
+<guid isPermaLink="false">der-abwasch-bleibt:af92f6f1f3b2</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Band 2: Der Band „Der Abwasch bleibt“ ist neu in der Bibliothek.</description>
+<category>ser-projekt-sachbuch</category>
+</item>
+</channel>
+</rss>

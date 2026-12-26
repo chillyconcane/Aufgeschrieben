@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>YAWA – Änderungen</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/</link>
+<description>Was sich in den Büchern der Bibliothek geändert hat.</description>
+<language>de-de</language>
+<lastBuildDate>Sat, 26 Dec 2026 12:44:43 +0000</lastBuildDate>
+<atom:link href="https://chillyconcane.github.io/Aufgeschrieben/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Der Band „Tierreime zum Ausmalen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/ausmalbuch/</link>
+<guid isPermaLink="false">ausmalbuch:9fa2d94b03cf</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Tierreime zum Ausmalen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Der Band „Der Abwasch bleibt“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/der-abwasch-bleibt/</link>
+<guid isPermaLink="false">der-abwasch-bleibt:af92f6f1f3b2</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Der Abwasch bleibt“ ist neu in der Bibliothek.</description>
+<category>ser-projekt-sachbuch</category>
+</item>
+<item>
+<title>Der Band „Stampfen, Brüllen, Staunen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/dinosaurier/</link>
+<guid isPermaLink="false">dinosaurier:edc87f03a538</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Stampfen, Brüllen, Staunen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Der Band „Frühling, Sommer, Herbst, Winter“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/jahreszeiten/</link>
+<guid isPermaLink="false">jahreszeiten:9f84b46e17ab</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Frühling, Sommer, Herbst, Winter“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Der Band „Keiner war’s?“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/keiner-wars/</link>
+<guid isPermaLink="false">keiner-wars:982732349b21</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Keiner war’s?“ ist neu in der Bibliothek.</description>
+</item>
+<item>
+<title>Der Band „Rollen, Fahren, Fliegen“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/rollen-fahren-fliegen/</link>
+<guid isPermaLink="false">rollen-fahren-fliegen:2a17c0712abe</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Rollen, Fahren, Fliegen“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Der Band „Saftig, Süß, Knackig“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/saftig-suess-knackig/</link>
+<guid isPermaLink="false">saftig-suess-knackig:32660806d760</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Saftig, Süß, Knackig“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+<item>
+<title>Der Band „Brüllen, Muhen, Quaken“ ist neu in der Bibliothek.</title>
+<link>https://chillyconcane.github.io/Aufgeschrieben/buch/tiere/</link>
+<guid isPermaLink="false">tiere:9fa2d94b03cf</guid>
+<pubDate>Fri, 25 Dec 2026 09:35:33 +0000</pubDate>
+<description>Der Band „Brüllen, Muhen, Quaken“ ist neu in der Bibliothek.</description>
+<category>ser-ausmalbuecher-3-5</category>
+</item>
+</channel>
+</rss>
